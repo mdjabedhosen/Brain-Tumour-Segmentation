@@ -1,0 +1,11 @@
+# Datasets
+imagesTr/
+imagesTs/
+labelsTr/
+
+# OS files
+.DS_Store
+
+# Python/Jupyter
+.ipynb_checkpoints/
+__pycache__/
